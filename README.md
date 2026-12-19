@@ -1,9 +1,7 @@
 # COMMON SPRING BOOT PROPERTIES
 #
 # This sample file is provided as a guideline.
-# entirety to your own application.               ^^^
-# ===================================================================
-
+# entirety to your own application.
 
 # ----------------------------------------
 # CORE PROPERTIES
