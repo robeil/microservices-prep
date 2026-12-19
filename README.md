@@ -3,9 +3,7 @@
 # This sample file is provided as a guideline.
 # entirety to your own application.
 
-# ----------------------------------------
 # CORE PROPERTIES
-# ----------------------------------------
 
 # BANNER
 banner.charset=UTF-8 # Banner file encoding.
